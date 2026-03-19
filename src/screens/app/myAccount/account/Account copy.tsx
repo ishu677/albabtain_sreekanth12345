@@ -1,0 +1,435 @@
+import React, { FC, useEffect, useState, useRef, useContext } from "react";
+import {
+  View,
+  FlatList,
+  ScrollView,
+  RefreshControl,
+  I18nManager,
+  Alert,
+} from "react-native";
+import { useNavigation, useIsFocused } from "@react-navigation/native";
+import { useTranslation } from "react-i18next";
+import { NativeStackNavigationProp } from "@react-navigation/native-stack";
+import { useDispatch, useSelector } from "react-redux";
+import Toast from "react-native-toast-message";
+import AsyncStorage from "@react-native-async-storage/async-storage";
+import ReactNativeBiometrics, { BiometryTypes } from "react-native-biometrics";
+import { AppStackProps } from "../../../../@types";
+import { Images, Colors, Fonts } from "../../../../constants";
+import { NavigationScreens } from "../../../../navigations/NavigationScreens";
+import { HeaderMain, Button, CommonLoader } from "../../../../components";
+import styles from "./Account.styles";
+import {
+  ProfileCard,
+  ProfileUtil,
+  ProfileListCard,
+  ContactTypeModal,
+} from "../templates";
+import { UserContext } from "../../../../context";
+import { User } from "../../../../context/userContext";
+import { handleSignout } from "../../../../constants/helper";
+import { getUserProfile } from "../../../../store/slices/accountSlice";
+import { useAppDispatch } from "../../../../store/dispatchHooks";
+import { updateFingureSignatureApi } from "../../../../services/appServices";
+import {
+  signatureData,
+  clearData,
+} from "../../../../store/slices/signatureSlice";
+const rnBiometrics = new ReactNativeBiometrics();
+
+type AccountScreenNavigationType = NativeStackNavigationProp<
+  AppStackProps,
+  NavigationScreens.Account
+>;
+
+const Account: FC = () => {
+  const navigation = useNavigation<AccountScreenNavigationType>();
+  const { t } = useTranslation();
+  const isFocused = useIsFocused();
+  const dispatch = useAppDispatch();
+  const { setIsLoggedIn } = useContext<User>(UserContext);
+  const { userProfile } = useSelector((state: any) => state?.account);
+
+  const signatureInfo = useSelector((state: any) => state?.signature);
+  const [isModalVisible, setIsModalVisible] = useState(false);
+  const [selectedType, setSelectedType] = useState<number>(1);
+  const [loading, setLoading] = useState<boolean>(false);
+  const [isSensor, setSensor] = useState<boolean>(false);
+  const [refreshing, setRefreshing] = useState<boolean>(false);
+  const [toggleValue, setToggleValue] = useState<boolean>(
+    signatureInfo &&
+      signatureInfo.data &&
+      signatureInfo.data.isSignature &&
+      userProfile &&
+      userProfile.data &&
+      userProfile.data.finger_signature_status &&
+      userProfile.data.finger_signature_status === 1
+      ? true
+      : false
+  );
+  const [loading1, setLoading1] = useState<boolean>(false);
+
+  const listData = [
+    { id: 1, type: "faq", name: t("pr_faq"), image: Images.faq_icon },
+    {
+      id: 2,
+      type: "term",
+      name: t("pr_term_conditions"),
+      image: Images.term_icon,
+    },
+    {
+      id: 3,
+      type: "privacy",
+      name: t("pr_privacy_policy"),
+      image: Images.privacy_icon,
+    },
+    {
+      id: 4,
+      type: "language",
+      name: t("pr_change_language"),
+      image: Images.contact_us,
+    },
+    {
+      id: 5,
+      type: "fingerprint",
+      name: t("pr_fingerprint_login"),
+      image: Images.finger_print_profie,
+    },
+  ];
+
+  useEffect(() => {
+    let token = "";
+    dispatch(getUserProfile(token));
+    setSelectedType(1);
+    sensorAction();
+    if (
+      userProfile &&
+      userProfile.data &&
+      userProfile.data.finger_signature_status &&
+      userProfile.data.finger_signature_status === 1
+    ) {
+      setToggleValue(true);
+    } else {
+      setToggleValue(false);
+    }
+  }, [isFocused]);
+
+  useEffect(() => {
+    if (
+      toggleValue === true &&
+      userProfile &&
+      userProfile.data &&
+      userProfile.data.finger_signature_status &&
+      userProfile.data.finger_signature_status === 0
+    ) {
+      fingerprintAction();
+    } else if (
+      toggleValue === false &&
+      userProfile &&
+      userProfile.data &&
+      userProfile.data.finger_signature_status &&
+      userProfile.data.finger_signature_status === 0
+    ) {
+      let pKey = "";
+      updateFingureSignature(pKey);
+    } else if (
+      toggleValue === false &&
+      userProfile &&
+      userProfile.data &&
+      userProfile.data.finger_signature_status &&
+      userProfile.data.finger_signature_status === 1
+    ) {
+      let pKey = "";
+      updateFingureSignature(pKey);
+    }
+  }, [toggleValue]);
+
+  const sensorAction = () => {
+    rnBiometrics.isSensorAvailable().then((resultObject) => {
+      setSensor(true);
+    });
+  };
+
+  useEffect(() => {
+    if (userProfile && !userProfile.isLoading) {
+      setRefreshing(false);
+    }
+  }, [userProfile?.isLoading]);
+
+  const biometricsSignatureAction = async () => {
+    let epochTimeSeconds = Math.round(new Date().getTime() / 1000).toString();
+    let payload = "abc";
+    rnBiometrics
+      .createSignature({
+        promptMessage: "Sign in",
+        payload: payload,
+      })
+      .then((resultObject) => {
+        const { success, signature } = resultObject;
+        if (success) {
+          console.log("signature----", signature);
+          // verifySignatureWithServer(signature, payload);
+        }
+      })
+      .catch((error) => {
+        console.log("error----", error);
+      });
+  };
+
+  const signatureFunction = (data: any) => {
+    try {
+      dispatch(signatureData(data));
+    } catch (error) {}
+  };
+
+  const updateFingureSignature = async (publicKey: any) => {
+    const lang = await AsyncStorage.getItem("@Language");
+    const reqData = {
+      signature: publicKey,
+    };
+    //debugger;
+    setLoading1(true);
+    updateFingureSignatureApi(reqData, lang).then((response) => {
+      setLoading1(false);
+      if (response.status === true && publicKey != "") {
+        signatureFunction({ isSignature: true, key: publicKey });
+        Toast.show({
+          type: "success",
+          // text1: t("success"),
+          text2: t("enabled"),
+        });
+      } else if (response.status === true && publicKey == "") {
+        Toast.show({
+          type: "success",
+          // text1: t("success"),
+          text2: t("disabled"),
+        });
+      } else {
+        Toast.show({
+          type: "error",
+          // text1: t("error"),
+          text2: response?.msg,
+        });
+      }
+    });
+  };
+
+  const biometricsKeyCreateAction = async () => {
+    rnBiometrics.createKeys().then(async (resultObject: any) => {
+      const { publicKey } = resultObject;
+      if (publicKey) {
+        updateFingureSignature(publicKey);
+      }
+    });
+  };
+
+  const biometricsKeyAction = async () => {
+    //  / biometricsKeyCreateAction();
+    rnBiometrics.biometricKeysExist().then((resultObject) => {
+      const { keysExist } = resultObject;
+      if (keysExist) {
+        if (signatureInfo && signatureInfo.data && signatureInfo.data.key) {
+          let key = signatureInfo.data.key;
+          updateFingureSignature(key);
+        } else {
+        }
+      } else {
+        biometricsKeyCreateAction();
+      }
+    });
+  };
+
+  const fingerprintAction = async () => {
+    rnBiometrics.isSensorAvailable().then((resultObject) => {
+      const { available, biometryType } = resultObject;
+      if (available && biometryType === BiometryTypes.TouchID) {
+        rnBiometrics
+          .simplePrompt({ promptMessage: "Confirm touchID" })
+          .then((resultObject) => {
+            const { success } = resultObject;
+            if (success) {
+              biometricsKeyAction();
+            } else {
+              setToggleValue(false);
+            }
+          })
+          .catch(() => {
+            console.log("biometrics failed");
+          });
+      } else if (available && biometryType === BiometryTypes.FaceID) {
+        rnBiometrics
+          .simplePrompt({ promptMessage: "Confirm faceID" })
+          .then((resultObject) => {
+            const { success } = resultObject;
+            if (success) {
+              biometricsKeyAction();
+            } else {
+              setToggleValue(false);
+            }
+          })
+          .catch(() => {
+            console.log("biometrics failed");
+          });
+      } else if (available && biometryType === BiometryTypes.Biometrics) {
+        rnBiometrics
+          .simplePrompt({ promptMessage: "Confirm fingerprint" })
+          .then((resultObject) => {
+            const { success } = resultObject;
+            if (success) {
+              biometricsKeyAction();
+            } else {
+              setToggleValue(false);
+            }
+          })
+          .catch(() => {
+            console.log("biometrics failed");
+          });
+      } else {
+        console.log("Biometrics not supported");
+      }
+    });
+  };
+
+  const fetchData = () => {
+    setRefreshing(true);
+    let token = "";
+    dispatch(getUserProfile(token));
+  };
+
+  const goBack = () => {
+    navigation.goBack();
+  };
+
+  const notificationAction = () => {
+    navigation.navigate(NavigationScreens.Notifications);
+  };
+  const cartAction = () => {
+    navigation.navigate(NavigationScreens.Cart);
+  };
+
+  const onPressMenuItems = (item: any) => {
+    if (item?.type == "faq") {
+      navigation.navigate(NavigationScreens.Faq);
+    } else if (item?.type == "term") {
+      navigation.navigate(NavigationScreens.Term);
+    } else if (item?.type == "privacy") {
+      navigation.navigate(NavigationScreens.PrivacyPolicy);
+    } else if (item?.type == "language") {
+      navigation.navigate(NavigationScreens.ChangeLanguage);
+    } else if (item?.type == "fingerprint") {
+      // navigation.navigate(NavigationScreens.ChangeLanguage);
+    }
+  };
+  const logoutAction = () => {
+    setLoading(true);
+    dispatch({ type: "LOGOUT" });
+    handleSignout(setIsLoggedIn);
+  };
+  const onPressAction = () => {
+    navigation.navigate(NavigationScreens.MyAccount);
+  };
+  const onContactUsAction = () => {
+    setIsModalVisible(true);
+  };
+  const onAddressBookAction = () => {
+    navigation.navigate(NavigationScreens.AddressList);
+  };
+  const onWalletAction = () => {
+    navigation.navigate(NavigationScreens.MyWallet);
+  };
+  const onReferAction = () => {
+    navigation.navigate(NavigationScreens.Refer);
+  };
+  const handleContactType = () => {
+    setIsModalVisible(false);
+    if (selectedType == 1) {
+      navigation.navigate(NavigationScreens.ContactUs);
+    } else {
+      navigation.navigate("Chat");
+    }
+  };
+  const onPressContactType = (item: any) => {
+    setSelectedType(item);
+  };
+
+  const handleClose = () => {
+    setIsModalVisible(false);
+  };
+
+  const toggleAction = (newState: any) => {
+    setToggleValue(newState);
+  };
+  const _renderItem = (item: any, index: any) => {
+    return (
+      <ProfileListCard
+        item={item}
+        index={index}
+        onPress={() => onPressMenuItems(item)}
+        toggleValue={toggleValue}
+        setToggleValue={toggleAction}
+        isSensor={isSensor}
+      />
+    );
+  };
+
+  return (
+    <View style={styles.container}>
+      <HeaderMain
+        leftIcon={Images.logo_dark}
+        isCart={true}
+        rightIcon2={Images.notification_icon}
+        onPressRight1={cartAction}
+        onPressRight2={notificationAction}
+      />
+      <ScrollView
+        showsVerticalScrollIndicator={false}
+        refreshControl={
+          <RefreshControl refreshing={refreshing} onRefresh={fetchData} />
+        }
+      >
+        <ProfileCard
+          onPressEdit={onPressAction}
+          onPressContactUs={onContactUsAction}
+          onPressAddressBook={onAddressBookAction}
+          onPressWallet={onWalletAction}
+          onPressRefer={onReferAction}
+          userData={userProfile?.data}
+        />
+
+        <View style={styles.list}>
+          <FlatList
+            //contentContainerStyle={styles.list}
+            data={listData}
+            renderItem={({ item, index }) => _renderItem(item, index)}
+            showsHorizontalScrollIndicator={false}
+            showsVerticalScrollIndicator={false}
+            scrollEnabled={false}
+          />
+        </View>
+      </ScrollView>
+      <View style={styles.bottom}>
+        <Button
+          onPress={logoutAction}
+          style={styles.btn}
+          titleStyle={styles.btnTxt}
+          title={t("pr_logout")}
+          leftIcon={Images.logout_icon}
+          letfIconStyle={styles.leftIcon}
+          isLoading={loading}
+          indicatorColor={Colors.primaryColor}
+        />
+      </View>
+      <ContactTypeModal
+        isModalVisible={isModalVisible}
+        handleDeliveryType={handleContactType}
+        handleClose={handleClose}
+        onPress={onPressContactType}
+        selectedType={selectedType}
+      />
+
+      {/*{userProfile && userProfile.isLoading && <CommonLoader loading={true} />}*/}
+    </View>
+  );
+};
+
+export default Account;

@@ -1,0 +1,1554 @@
+[
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxxhdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxxhdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_user_location.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_user_location.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_add_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_add_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_offers_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_offers_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_edit.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_edit.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_products_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_products_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_user_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_user_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_rewards.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_rewards.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_booking_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_booking_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_home_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_home_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_edit.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_edit.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_home1.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_home1.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_snap_chat.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_snap_chat.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_add_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_add_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_faq_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_faq_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_tik_tok_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_tik_tok_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_insta_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_insta_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_xplpzy.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_xplpzy.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_promotion_pr6.jpg.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_promotion_pr6.jpg"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_vehicle_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_vehicle_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_logo_dark.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_logo_dark.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_arrow_up.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_arrow_up.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_close_light.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_close_light.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_notification_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_notification_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_faq_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_faq_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_thread_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_thread_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_email_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_email_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_node_modules_reactnativedropdownpicker_src_themes_dark_icons_arrowup.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/node_modules_reactnativedropdownpicker_src_themes_dark_icons_arrowup.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_arrow_up.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_arrow_up.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_door_to_door.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_door_to_door.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_live_chat.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_live_chat.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_layer_1xpel.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_layer_1xpel.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_node_modules_reactnative_libraries_newappscreen_components_logo.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/node_modules_reactnative_libraries_newappscreen_components_logo.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_markaricon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_markaricon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_delivery_van.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_delivery_van.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_profile_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_profile_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_batteries.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_batteries.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_call_dialler_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_call_dialler_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_profile.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_profile.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_modeln.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_modeln.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_youtube_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_youtube_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_vb.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_vb.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_edit.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_edit.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_b1.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_b1.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_node_modules_reactnativedropdownpicker_src_themes_dark_icons_tick.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/node_modules_reactnativedropdownpicker_src_themes_dark_icons_tick.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_copy_c.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_copy_c.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_node_modules_reactnavigation_elements_src_assets_backiconmask.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/node_modules_reactnavigation_elements_src_assets_backiconmask.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_welcome.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_welcome.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_ln_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_ln_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_location_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_location_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_ic_eye_open.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_ic_eye_open.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_refer.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_refer.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_calander_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_calander_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_search_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_search_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_profile2.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_profile2.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_add_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_add_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_home_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_home_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_bootsplash_logo.png.flat",
+        "source": "com.albabtainapp-main-62:/drawable-xhdpi/bootsplash_logo.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_arrow_left.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_arrow_left.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_logo_dark.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_logo_dark.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_reward.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_reward.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_down.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_down.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_van_light.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_van_light.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_password_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_password_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_down.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_down.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_b3.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_b3.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_star5.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_star5.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.albabtainapp-main-62:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_share_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_share_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.albabtainapp-main-62:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_insta_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_insta_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_arrow_d.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_arrow_d.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_branches.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_branches.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_cart_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_cart_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_arrow_down.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_arrow_down.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_hide_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_hide_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_car_wash.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_car_wash.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_live_chat.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_live_chat.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_booking_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_booking_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_fb_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_fb_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_arrow_l.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_arrow_l.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_arrow_left.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_arrow_left.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_tyre.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_tyre.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_support_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_support_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_vectorxds.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_vectorxds.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_profile_track.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_profile_track.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_tyre.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_tyre.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_tyre.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_tyre.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_upload_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_upload_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_membercard1.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_membercard1.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_enquiry.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_enquiry.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_services.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_services.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_down.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_down.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_promotion_pr2.jpg.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_promotion_pr2.jpg"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_profile_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_profile_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_pn.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_pn.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_fingerprint.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_fingerprint.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_profile_track.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_profile_track.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_chat1.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_chat1.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_tinting.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_tinting.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_contact_us.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_contact_us.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_door_to_door.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_door_to_door.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_wallet.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_wallet.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_home_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_home_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_camera.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_camera.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_accessories.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_accessories.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_arrow_up.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_arrow_up.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.albabtainapp-main-62:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_show_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_show_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_delivery_van.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_delivery_van.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_cal_left.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_cal_left.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_chat.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_chat.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_chat_online.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_chat_online.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_service_preference.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_service_preference.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_copy_c.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_copy_c.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_logo_light.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_logo_light.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_cal_left.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_cal_left.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_success.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_success.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_live_chat.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_live_chat.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_logo_light.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_logo_light.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_delete_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_delete_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_close_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_close_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_batteries.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_batteries.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_share_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_share_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_logo_dark.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_logo_dark.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_enquiry.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_enquiry.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_modelicon.jpg.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_modelicon.jpg"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.albabtainapp-main-62:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_welcome.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_welcome.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_send.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_send.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_ln_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_ln_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_tyres.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_tyres.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_profile_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_profile_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_van_light.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_van_light.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_service_station.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_service_station.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_products_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_products_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_messager.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_messager.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_service_station.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_service_station.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_services.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_services.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_node_modules_reactnativedropdownpicker_src_themes_light_icons_arrowdown.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/node_modules_reactnativedropdownpicker_src_themes_light_icons_arrowdown.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_chat_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_chat_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_search_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_search_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_cal_left.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_cal_left.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_fb_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_fb_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_thread_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_thread_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_japan_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_japan_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_call.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_call.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_success.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_success.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_location_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_location_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_promotion_pr1.jpg.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_promotion_pr1.jpg"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_logout_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_logout_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_address_book.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_address_book.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_send.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_send.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_service_preference.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_service_preference.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_calander_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_calander_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxxhdpi_bootsplash_logo.png.flat",
+        "source": "com.albabtainapp-main-62:/drawable-xxxhdpi/bootsplash_logo.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_arrow_d.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_arrow_d.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_lock_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_lock_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_listing.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_listing.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_calander_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_calander_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.albabtainapp-main-62:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_finger_print_profie.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_finger_print_profie.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_refer.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_refer.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-hdpi_bootsplash_logo.png.flat",
+        "source": "com.albabtainapp-main-62:/drawable-hdpi/bootsplash_logo.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_branch.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_branch.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_tik_tok_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_tik_tok_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-hdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-hdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_car_wash.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_car_wash.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_accessories.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_accessories.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_success.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_success.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.albabtainapp-main-62:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_arrow_down.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_arrow_down.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.albabtainapp-main-62:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_ic_eye_close.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_ic_eye_close.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_tinting.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_tinting.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_offer_bg.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_offer_bg.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_promo_bg.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_promo_bg.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_node_modules_reactnativedropdownpicker_src_themes_light_icons_close.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/node_modules_reactnativedropdownpicker_src_themes_light_icons_close.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_branch.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_branch.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_arrow_l.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_arrow_l.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_service_station.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_service_station.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_node_modules_reactnativedropdownpicker_src_themes_light_icons_tick.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/node_modules_reactnativedropdownpicker_src_themes_light_icons_tick.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_hide_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_hide_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_gallery.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_gallery.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_finger_print_profie.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_finger_print_profie.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_chat_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_chat_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_finger_print_profie.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_finger_print_profie.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_lock_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_lock_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_contact_us.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_contact_us.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_wallet.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_wallet.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_sms.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_sms.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_success_bg.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_success_bg.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_offers_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_offers_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_whatsapp_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_whatsapp_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_enquiry.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_enquiry.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_faq_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_faq_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_filter_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_filter_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_services.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_services.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_password_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_password_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_fingerprint.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_fingerprint.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_lubricant.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_lubricant.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_van_light.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_van_light.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_calander_light.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_calander_light.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.albabtainapp-main-62:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_profile_track.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_profile_track.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_fb_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_fb_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_vehicle_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_vehicle_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_equipments.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_equipments.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_arrow_l.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_arrow_l.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_bootsplash_logo.png.flat",
+        "source": "com.albabtainapp-main-62:/drawable-mdpi/bootsplash_logo.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_profile1.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_profile1.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_call_dialler_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_call_dialler_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_copy_c.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_copy_c.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_home.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_home.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_calander_light.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_calander_light.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_whatsapp_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_whatsapp_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_chat_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_chat_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_cart_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_cart_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_promotion_pr7.jpg.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_promotion_pr7.jpg"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_link.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_link.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_tinting.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_tinting.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_call_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_call_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_delivery_van.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_delivery_van.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_ln_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_ln_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_tyres.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_tyres.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_battery.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_battery.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_notification_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_notification_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_xplpzy.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_xplpzy.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_youtube_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_youtube_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_insta_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_insta_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.albabtainapp-main-62:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_calander_light.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_calander_light.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.albabtainapp-main-62:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_node_modules_reactnativedropdownpicker_src_themes_light_icons_arrowup.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/node_modules_reactnativedropdownpicker_src_themes_light_icons_arrowup.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_delete_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_delete_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_x_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_x_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_cal_right.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_cal_right.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_delete_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_delete_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_branch.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_branch.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_email_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_email_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_node_modules_reactnativecalendarstrip_src_img_rightarrowblack.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/node_modules_reactnativecalendarstrip_src_img_rightarrowblack.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_logout_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_logout_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_refer1.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_refer1.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_show_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_show_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_offer.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_offer.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_hide_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_hide_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_node_modules_reactnativecalendarstrip_src_img_leftarrowblack.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/node_modules_reactnativecalendarstrip_src_img_leftarrowblack.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_whatsapp.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_whatsapp.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_user_location.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_user_location.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_referal.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_referal.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_location_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_location_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_term_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_term_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_cal_right.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_cal_right.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_bootsplash_logo.png.flat",
+        "source": "com.albabtainapp-main-62:/drawable-xxhdpi/bootsplash_logo.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_chat_online.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_chat_online.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_b2.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_b2.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_thread_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_thread_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_chalet.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_chalet.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.albabtainapp-main-62:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_logogif.gif.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_logogif.gif"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_membercard.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_membercard.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_city_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_city_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.albabtainapp-main-62:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_japan_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_japan_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_tick.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_tick.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_lock_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_lock_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_rewards.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_rewards.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_vehicle_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_vehicle_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_lubricant.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_lubricant.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_contact_preference.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_contact_preference.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_promotion_pr3.jpg.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_promotion_pr3.jpg"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_call.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_call.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.albabtainapp-main-62:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_minus_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_minus_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_lubricant.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_lubricant.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_success_bg.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_success_bg.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_chat2.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_chat2.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_tik_tok_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_tik_tok_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_arrow_d.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_arrow_d.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_privacy_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_privacy_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_equipments.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_equipments.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_wallet.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_wallet.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_welcome.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_welcome.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_node_modules_reactnativedropdownpicker_src_themes_dark_icons_arrowdown.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/node_modules_reactnativedropdownpicker_src_themes_dark_icons_arrowdown.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_term_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_term_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_promo_bg.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_promo_bg.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_filter_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_filter_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_contact_preference.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_contact_preference.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_cal_right.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_cal_right.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_equipments.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_equipments.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_address_book.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_address_book.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_notification_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_notification_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_chat.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_chat.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_offer_bg.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_offer_bg.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_email_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_email_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_service_preference.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_service_preference.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_xplpzy.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_xplpzy.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_chat.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_chat.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_x_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_x_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_star1.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_star1.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_minus_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_minus_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_arrow_r.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_arrow_r.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_b5.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_b5.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_upload_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_upload_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_whatsapp_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_whatsapp_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_office.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_office.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable_autofill_highlight.xml.flat",
+        "source": "com.albabtainapp-main-62:/drawable/autofill_highlight.xml"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_close_light.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_close_light.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_city_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_city_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_privacy_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_privacy_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_x_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_x_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_door_to_door.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_door_to_door.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_star2.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_star2.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_close_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_close_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_visa_card.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_visa_card.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_made_in.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_made_in.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_tyres.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_tyres.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_user_location.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_user_location.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_b4.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_b4.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_products_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_products_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_arrow_down.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_arrow_down.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_search_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_search_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_user_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_user_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_user_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_user_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_support_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_support_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_send.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_send.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_logout_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_logout_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_call_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_call_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_refer.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_refer.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_wallet11.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_wallet11.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_node_modules_reactnativepaper_src_assets_backchevron.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/node_modules_reactnativepaper_src_assets_backchevron.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_car_wash.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_car_wash.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_offers_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_offers_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_booking2.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_booking2.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_star4.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_star4.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_offer_bg.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_offer_bg.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_promotion_pr4.jpg.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_promotion_pr4.jpg"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_term_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_term_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_address_book.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_address_book.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_close_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_close_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_branches.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_branches.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_call_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_call_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_call.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_call.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_branches.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_branches.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_contact_us.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_contact_us.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_referal.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_referal.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_booking1.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_booking1.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_success_bg.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_success_bg.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_youtube_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_youtube_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_language.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_language.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_batteries.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_batteries.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_master_card.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_master_card.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_rewards.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_rewards.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_logo_light.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_logo_light.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_close_light.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_close_light.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_referal.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_referal.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_share_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_share_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_privacy_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_privacy_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_vehicleseries.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_vehicleseries.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_japan_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_japan_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_upload_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_upload_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_home2.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_home2.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_contact_preference.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_contact_preference.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_city_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_city_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.albabtainapp-main-62:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_show_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_show_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable_rn_edit_text_material.xml.flat",
+        "source": "com.albabtainapp-main-62:/drawable/rn_edit_text_material.xml"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_node_modules_reactnativedropdownpicker_src_themes_dark_icons_close.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/node_modules_reactnativedropdownpicker_src_themes_dark_icons_close.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_promotion_pr5.jpg.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_promotion_pr5.jpg"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_minus_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_minus_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_accessories.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_accessories.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_star3.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_star3.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_promo_bg.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_promo_bg.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_arrow_left.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_arrow_left.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_arrow_r.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_arrow_r.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_booking_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_booking_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_cart_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_cart_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_fingerprint.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_fingerprint.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_call_dialler_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_call_dialler_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.albabtainapp-main-62:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_support_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_support_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_filter_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_filter_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xhdpi_assets_images_arrow_r.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xhdpi/assets_images_arrow_r.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-mdpi_assets_images_password_icon.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-mdpi/assets_images_password_icon.png"
+    },
+    {
+        "merged": "com.albabtainapp-merged_res-61:/drawable-xxhdpi_assets_images_chat_online.png.flat",
+        "source": "com.albabtainapp-res-54:/drawable-xxhdpi/assets_images_chat_online.png"
+    }
+]

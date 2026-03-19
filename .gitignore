@@ -1,0 +1,85 @@
+# ===============================
+# Node / JavaScript
+# ===============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===============================
+# React Native
+# ===============================
+.expo/
+.expo-shared/
+
+# ===============================
+# Android
+# ===============================
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/*.keystore
+android/*.jks
+android/captures/
+android/.idea/
+
+# ===============================
+# iOS
+# ===============================
+ios/Pods/
+ios/build/
+ios/*.xcworkspace
+ios/*.xcuserstate
+ios/.idea/
+ios/DerivedData/
+ios/Podfile.lock
+
+# ===============================
+# Environment files
+# ===============================
+.env
+.env.*
+!.env.example
+
+# ===============================
+# Metro / Cache
+# ===============================
+.metro-health-check*
+.cache/
+.tmp/
+
+# ===============================
+# Coverage / Tests
+# ===============================
+coverage/
+
+# ===============================
+# OS / Editor
+# ===============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*.iml
+
+# ===============================
+# Logs
+# ===============================
+logs/
+*.log
+
+# ===============================
+# Bundles / Releases
+# ===============================
+*.apk
+*.aab
+*.ipa
+
+# ===============================
+# Misc
+# ===============================
+*.tgz

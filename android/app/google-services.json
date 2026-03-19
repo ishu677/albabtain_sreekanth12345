@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "729813639739",
+    "project_id": "albabtain-7d5bc",
+    "storage_bucket": "albabtain-7d5bc.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729813639739:android:7eca7d431d36b15f8e321e",
+        "android_client_info": {
+          "package_name": "com.albabtain"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzkKeRn64UGeN9Jx6u9rIAReR_TgRb_0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729813639739:android:6e43a1188173ed058e321e",
+        "android_client_info": {
+          "package_name": "com.alpaptainapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzkKeRn64UGeN9Jx6u9rIAReR_TgRb_0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729813639739:android:f9e72cc581ea110b8e321e",
+        "android_client_info": {
+          "package_name": "com.service_station"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzkKeRn64UGeN9Jx6u9rIAReR_TgRb_0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

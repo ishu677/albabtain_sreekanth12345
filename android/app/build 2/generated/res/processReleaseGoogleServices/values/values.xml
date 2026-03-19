@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">729813639739</string>
+    <string name="google_api_key" translatable="false">AIzaSyCzkKeRn64UGeN9Jx6u9rIAReR_TgRb_0U</string>
+    <string name="google_app_id" translatable="false">1:729813639739:android:6e43a1188173ed058e321e</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCzkKeRn64UGeN9Jx6u9rIAReR_TgRb_0U</string>
+    <string name="google_storage_bucket" translatable="false">albabtain-7d5bc.appspot.com</string>
+    <string name="project_id" translatable="false">albabtain-7d5bc</string>
+</resources>
